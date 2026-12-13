@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Happy Birthday My Love 💖</title>
-<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Dancing+Script:wght@700&family=Playfair+Display:ital,wght@0,700;1,400;1,600&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Montserrat:wght@300;500&family=Homemade+Apple&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Courgette&display=swap" rel="stylesheet">
 <style>
   :root {
     --pink: #ff4d8d; --rose: #ff8fb8; --blush: #ffd1e3; --gold: #ffd36e; --cream: #fffaf3; --wine: #7a1450;
@@ -12,7 +12,7 @@
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html, body { height: 100%; overflow: hidden; }
-  body { font-family: 'Montserrat', sans-serif; color: #fff; -webkit-tap-highlight-color: transparent;
+  body { font-family: 'Courgette', cursive; color: #fff; -webkit-tap-highlight-color: transparent;
          background: radial-gradient(ellipse at 50% 0%, var(--night3), var(--night2) 45%, var(--night1)); }
 
   /* ---------- layers ---------- */
@@ -72,17 +72,17 @@
   @keyframes popIn { 0% { opacity: 0; transform: scale(.2) rotate(-10deg); } 70% { transform: scale(1.08); } }
   @keyframes shimmer { to { background-position: -300% 0; } }
 
-  .script { font-family: 'Pacifico', cursive; font-weight: 400; }
-  .serif { font-family: 'Playfair Display', serif; font-style: italic; }
+  .script { font-family: 'Courgette', cursive; font-weight: 400; }
+  .serif { font-family: 'Courgette', cursive; }
   .grad { background: linear-gradient(90deg, #fff, var(--gold), var(--rose), #fff); background-size: 300% 100%;
           -webkit-background-clip: text; background-clip: text; color: transparent;
           filter: drop-shadow(0 0 14px rgba(255,77,141,.7)); animation: shimmer 5s linear infinite; }
   .sec-title { font-size: clamp(2.2rem, 7vw, 4rem); line-height: 1.3; }
   .sec-sub { font-size: clamp(1.1rem, 3vw, 1.5rem); color: var(--blush); margin-top: 6px; }
-  .hint { margin-top: 24px; font-size: .85rem; letter-spacing: 4px; text-transform: uppercase; font-weight: 300;
+  .hint { margin-top: 24px; font-size: .85rem; letter-spacing: 4px; text-transform: uppercase;
           color: var(--blush); animation: pulse 1.6s ease-in-out infinite; }
 
-  .btn { margin-top: 26px; padding: 15px 40px; font: 500 1.05rem 'Montserrat', sans-serif; letter-spacing: .5px;
+  .btn { margin-top: 26px; padding: 15px 40px; font: 1.05rem 'Courgette', cursive; letter-spacing: .5px;
          color: #fff; cursor: pointer; border: 0; border-radius: 40px;
          background: linear-gradient(135deg, var(--pink), #b5179e);
          box-shadow: 0 10px 30px rgba(255,77,141,.55), inset 0 1px 0 rgba(255,255,255,.35);
@@ -90,7 +90,7 @@
   .btn:hover, .btn:focus-visible { transform: translateY(-3px) scale(1.06); box-shadow: 0 16px 44px rgba(255,77,141,.85); outline: none; }
   .hidden { display: none !important; }
   .btn.show { animation: popIn .9s cubic-bezier(.3,1.6,.5,1) both; }
-  .chip { margin-top: 12px; padding: 8px 18px; border-radius: 30px; cursor: pointer; font: 300 .9rem 'Montserrat', sans-serif;
+  .chip { margin-top: 12px; padding: 8px 18px; border-radius: 30px; cursor: pointer; font: .9rem 'Courgette', cursive;
           color: #fff; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.3); backdrop-filter: blur(6px); }
 
   /* ---------- 0. intro lines ---------- */
@@ -291,7 +291,7 @@
         background: radial-gradient(circle at 35% 35%, #fff 0 2px, #ecdcc6 3px, #c9b08c 5px, transparent 5.5px) 0 100% / 12px 12px repeat-x,
                     radial-gradient(circle, #e8c36a 0 1px, transparent 1.6px) 7px 9px / 29px 23px,
                     linear-gradient(90deg, #c97a90, #f3bccb 25%, #fde4ea 45%, #f3bccb 70%, #c06f86); }
-  .cake-text { position: absolute; bottom: 20px; width: 100%; font: 700 2rem 'Dancing Script', cursive; z-index: 1;
+  .cake-text { position: absolute; bottom: 20px; width: 100%; font: 2rem 'Courgette', cursive; z-index: 1;
                background: linear-gradient(90deg, #8a3a55, #b8860b, #8a3a55); -webkit-background-clip: text; background-clip: text; color: transparent;
                opacity: 0; }
   .active .cake-text { animation: riseIn 1s 3.2s forwards; }
@@ -306,7 +306,7 @@
   @keyframes riseIn { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: none; } }
 
   .love-words { min-height: 64px; margin-top: 14px; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 16px; }
-  .love-words span { font-family: 'Pacifico', cursive; font-size: clamp(1.8rem, 5vw, 3rem); color: var(--gold);
+  .love-words span { font-family: 'Courgette', cursive; font-size: clamp(1.8rem, 5vw, 3rem); color: var(--gold);
                      text-shadow: 0 0 14px var(--pink), 0 0 30px var(--pink); animation: popWord .9s cubic-bezier(.3,1.8,.5,1) both; }
   @keyframes popWord { 0% { opacity: 0; transform: scale(0) rotate(-20deg); } 60% { transform: scale(1.4) rotate(6deg); } 100% { opacity: 1; transform: none; } }
   .wish { margin-top: 8px; font-size: 1rem; letter-spacing: 1px; color: var(--blush); opacity: 0; }
@@ -338,7 +338,7 @@
   .front b { font-size: 3.2rem; animation: beat 1.2s ease-in-out infinite; }
   .front small { margin-top: 8px; font-size: .75rem; letter-spacing: 3px; text-transform: uppercase; opacity: .8; }
   .back { transform: rotateY(180deg); background: var(--cream); color: var(--wine);
-          font: italic 600 1.25rem/1.35 'Cormorant Garamond', serif; box-shadow: 0 14px 34px rgba(0,0,0,.35); }
+          font: 1.25rem/1.35 'Courgette', cursive; box-shadow: 0 14px 34px rgba(0,0,0,.35); }
   .back::before { content: '❝'; font-size: 2rem; color: var(--pink); line-height: 1; }
   @keyframes beat { 0%,100% { transform: scale(1); } 15% { transform: scale(1.22); } 30% { transform: scale(1); } 45% { transform: scale(1.15); } }
 
@@ -348,7 +348,7 @@
   @keyframes bob { 50% { transform: translateY(-12px) rotate(-1deg); } }
   .env-back { position: absolute; inset: 0; border-radius: 8px; background: #c9375f; }
   .paper { position: absolute; left: 16px; right: 16px; top: 12px; height: 180px; z-index: 2; border-radius: 6px;
-           background: var(--cream); color: #c2185b; font: 1.5rem 'Pacifico', cursive; padding-top: 22px;
+           background: var(--cream); color: #c2185b; font: 1.5rem 'Courgette', cursive; padding-top: 22px;
            transition: transform 1s .7s cubic-bezier(.3,1.3,.5,1); }
   .env-front { position: absolute; inset: 0; z-index: 3; border-radius: 8px; background: linear-gradient(160deg, #ff7aa5, #e04a78);
                clip-path: polygon(0 0, 50% 58%, 100% 0, 100% 100%, 0 100%); }
@@ -372,12 +372,12 @@
             box-shadow: 0 30px 80px rgba(0,0,0,.5), 0 0 60px rgba(255,77,141,.35);
             animation: unfold 1.3s cubic-bezier(.3,1.3,.5,1) both; }
   @keyframes unfold { from { transform: perspective(900px) rotateX(80deg) translateY(-60px); opacity: 0; } }
-  .letter h2 { font: 700 2.6rem 'Dancing Script', cursive; color: var(--pink); margin-bottom: 10px; }
-  #typed { font: 400 1.3rem/2 'Homemade Apple', cursive; white-space: pre-wrap; text-align: left; } /* old-fashioned handwriting */
+  .letter h2 { font: 2.6rem 'Courgette', cursive; color: var(--pink); margin-bottom: 10px; }
+  #typed { font: 1.3rem/2 'Courgette', cursive; white-space: pre-wrap; text-align: left; } /* old-fashioned handwriting */
   #typed .w { display: inline-block; opacity: 0; }
   #typed .w.show { animation: wordIn .6s ease forwards; }
   @keyframes wordIn { from { opacity: 0; transform: translateY(12px) scale(.85); filter: blur(4px); } to { opacity: 1; transform: none; filter: none; } }
-  .sign { font: 700 2.2rem 'Dancing Script', cursive; text-align: right; margin-top: 14px; color: var(--pink); opacity: 0; transition: opacity 1.5s; }
+  .sign { font: 2.2rem 'Courgette', cursive; text-align: right; margin-top: 14px; color: var(--pink); opacity: 0; transition: opacity 1.5s; }
   .sign.show { opacity: 1; }
 
   /* ---------- shy rose: a hand-drawn character draws itself, then shyly offers a rose ---------- */
@@ -485,7 +485,7 @@
   .btn.ghost { margin-top: 8px; padding: 10px 26px; font-size: .95rem; background: rgba(255,255,255,.12);
                border: 1px solid rgba(255,255,255,.28); box-shadow: none; }
   .btn.ghost:hover, .btn.ghost:focus-visible { box-shadow: 0 8px 22px rgba(0,0,0,.3); }
-  .rec-stage { display: flex; align-items: center; gap: 12px; font: 500 1.1rem 'Montserrat', sans-serif; }
+  .rec-stage { display: flex; align-items: center; gap: 12px; font: 1.1rem 'Courgette', cursive; }
   .rec-dot { width: 14px; height: 14px; border-radius: 50%; background: #ff2e4d; box-shadow: 0 0 14px #ff2e4d;
              animation: recPulse 1s ease-in-out infinite; }
   @keyframes recPulse { 50% { opacity: .25; transform: scale(.7); } }
@@ -512,6 +512,8 @@
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   }
+.st-content{height:100vh;grid-template-rows:30vh 70vh;grid-template-columns:[flag-cl-start balloon-l-start]1fr[flag-cl-end balloon-l-end flag-l-start frame-start]1fr[flag-l-end flag-r-start]1fr[flag-r-end flag-cr-start balloon-r-start frame-end]1fr[flag-cr-end balloon-r-end];display:grid;position:absolute;overflow:hidden}.st-content>*{width:100%}@media only screen and (max-width:800px){.st-content{grid-template-columns:[flag-l-start balloon-l-start frame-start]1fr[balloon-l-end flag-l-end flag-r-start balloon-r-start]1fr[flag-r-end balloon-r-end frame-end]}}.st-frame{opacity:0;text-align:center;flex-direction:column;grid-area:2/frame-start/3/frame-end;justify-content:space-evenly;align-items:center;display:none}.st-balloon{width:130%;grid-row:1/-1}.st-balloon--left{grid-column:balloon-l-start/balloon-l-end;animation:st-balloon-move 4s linear infinite}@media (max-width:800px){.st-balloon--left{margin-left:-25%}}@media (max-width:500px){.st-balloon--left{margin-left:-40%}}.st-balloon--right{grid-column:balloon-r-start/balloon-r-end;margin-left:-20%;animation:st-balloon-move 4s linear infinite reverse}@media (max-width:800px){.st-balloon--right{margin-left:25%}.st-balloon{width:100%}}@media (max-width:500px){.st-balloon{width:120%}}.st-flag{z-index:0;grid-row:1/2}.st-flag--c-left{grid-column:flag-cl-start/flag-cl-end}@media (max-width:800px){.st-flag--c-left{display:none}}.st-flag--c-right{grid-column:flag-cr-start/flag-cr-end}@media (max-width:800px){.st-flag--c-right{display:none}}.st-flag--left{grid-column:flag-l-start/flag-l-end}.st-flag--right{grid-column:flag-r-start/flag-r-end}@media (max-width:800px){.st-flag{margin-top:20%;transform:scale(1.2)}}.st-img-back{height:calc(20*var(--u));width:calc(20*var(--u));background-color:#ffa8dc;border-radius:50%;position:relative}@media (max-width:800px){.st-img-back{height:calc(35*var(--u));width:calc(35*var(--u))}}@media (max-width:500px){.st-img-back{height:calc(20*var(--u));width:calc(20*var(--u))}}.st-bd-pic{height:83.3333%;width:83.3333%;background-image:url(assets/story/pic.jpeg);background-position:top;background-repeat:no-repeat;background-size:cover;border-style:dotted;border-color:#fff;border-radius:50%;position:absolute;top:50%;left:50%;overflow:hidden;transform:translate(-50%,-50%)}.st-cap{height:33.3333%;position:absolute;top:-15%;left:50%;transform:translate(0)}.st-confetti{height:150%;width:150%;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)}.st-cake{height:70%;width:70%;position:absolute;top:90%;left:50%;transform:translate(-50%,-50%)}.st-HBD-text{width:90%}.st-HBD{padding:0;font-size:calc(2.4*var(--u))}@media (max-width:800px){.st-HBD{font-size:calc(3.4*var(--u))}}@media (max-width:500px){.st-HBD{font-size:calc(3*var(--u))}}.st-nickname{padding:0;font-size:calc(3.2*var(--u))}@media (max-width:800px){.st-nickname{font-size:calc(4.2*var(--u))}}@media (max-width:500px){.st-nickname{font-size:calc(3.8*var(--u))}}.st-scroll{height:70%;width:80%;font-size:calc(2.4*var(--u));position:relative;overflow-y:hidden}@media (max-width:800px){.st-scroll{height:60%}}@media (max-width:500px){.st-scroll{height:80%;font-size:calc(2.2*var(--u))}}.st-text{text-align:center;position:absolute;top:50%;left:0;transform:translate(0)}.st-btn{height:calc(15*var(--u));width:calc(15*var(--u));background-position:50%;background-repeat:no-repeat;background-size:contain;animation:st-heart-beat 2s linear infinite alternate;display:none;position:absolute;top:60%;left:50%;overflow:hidden;transform:translateY(-50%)}.st-btn-ref{text-align:center;color:#fff;font-size:calc(1.8*var(--u));display:none;position:absolute;top:90%;left:50%;transform:translate(-50%)}.st-switch{background-image:url(assets/story/bulb.svg)}.st-gift{background-image:url(assets/story/gift.svg)}.st-door-in,.st-door-out{background-image:url(assets/story/door.svg)}.st-darkroom,.st-flash,.st-giftroom,.st-empty-room,.st-hallway{text-align:center;height:100vh;width:100vw;position:absolute}.st-darkroom{background-color:#000}.st-flash{pointer-events:none;background-color:#fff}.st-giftroom,.st-empty-room{background-color:#141852}.st-hallway{background-image:radial-gradient(rgba(0,0,0,0),#000),url(assets/story/Hallway.svg);background-position:50%;background-repeat:no-repeat;background-size:cover;overflow:hidden}.st-empty-room,.st-giftroom,.st-content{background-image:radial-gradient(rgba(0,0,0,0),rgba(0,0,0,.65)),url(assets/story/bedroom.svg);background-position:70%;background-repeat:no-repeat;background-size:cover}.st-bb-text,.st-gift-text,.st-hall-text,.st-room-text{text-align:center;width:80vw;opacity:0;font-size:calc(3.2*var(--u));display:inline-block;position:absolute;top:20%;left:50%;transform:translate(-50%,-50%)}.st-velas{width:1.5%;height:12%;-webkit-backface-visibility:hidden;backface-visibility:hidden;background:#fff;border-radius:calc(.625*var(--u));position:absolute;top:70%;left:50%}.st-velas:after,.st-velas:before{content:"";width:100%;height:5%;background:rgba(255,0,0,.4);position:absolute}.st-velas:after{top:25%;left:0}.st-velas:before{top:45%;left:0}.st-fuego{width:100%;height:40%;border-radius:100%;margin-left:-2.6px;position:absolute;top:-50%;left:60%}.st-fuego:nth-child(1){animation:st-fuego 2s 6.5s infinite}.st-fuego:nth-child(2){animation:st-fuego 1.5s 6.5s infinite}.st-fuego:nth-child(3){animation:st-fuego 1s 6.5s infinite}.st-fuego:nth-child(4){animation:st-fuego .5s 6.5s infinite}.st-fuego:nth-child(5){animation:st-fuego .2s 6.5s infinite}@keyframes st-fuego{0%,to{box-shadow:0 0 250% 62.5% rgba(248,233,209,.2);background:rgba(254,248,97,.5);transform:scale(1)}50%{box-shadow:0 0 250% 125% rgba(248,233,209,.2);background:rgba(255,50,0,.1);transform:scale(0)}}@keyframes st-in{to{transform:translateY(0)}}@keyframes st-fade{0%{opacity:1}to{opacity:0}}@keyframes st-read{0%{opacity:0}25%{opacity:1}75%{opacity:1}to{opacity:0}}@keyframes st-heart-beat{0%{transform:translate(-50%,-50%)scale(1)}50%{transform:translate(-50%,-50%)scale(1.25)}to{transform:translate(-50%,-50%)scale(1)}}@keyframes st-balloon-move{0%{transform:translateY(0)rotate(0)}25%{transform:translateY(5%)rotate(3deg)}50%{transform:translateY(0)rotate(0)}75%{transform:translateY(-5%)rotate(-3deg)}to{transform:translateY(0)rotate(0)}}@keyframes st-move-up{0%{transform:translateY(0)}to{transform:translateY(-100%)}}.st-hidden{display:none}.st-fade-in{animation:st-fade 2s ease-in}.st-appear{animation:st-fade 2s linear reverse}.st-read{animation:st-read 4s linear}.st-move-up{animation:st-move-up var(--readTime)linear 3s}
+.st-flash{pointer-events:none}.st-frame .btn{margin-top:0}#story{position:fixed;inset:0;z-index:30;--u:10px;font-family:Courgette,cursive;color:#fff;overflow:hidden}@media(min-width:1200px){#story{--u:11.2px}}#story.st-done{opacity:0;pointer-events:none;transition:opacity 1.5s}
 </style>
 </head>
 <body>
@@ -519,10 +521,11 @@
 <div id="warm"></div>
 <div id="garland"></div>
 <canvas id="fx"></canvas>
-<button class="music" id="music" aria-label="Toggle birthday song">🎵</button>
+<div id="story">  <audio class="st-blast-aud"> <source src="assets/story/blast.mp3" type="audio/mpeg"> Your browser does not support the audio element. </audio> <audio class="st-hbd-aud"> <source src="assets/story/hbd.mp3" type="audio/mpeg"> Your browser does not support the audio element. </audio> <audio class="st-switch-aud"> <source src="assets/story/switch.mp3" type="audio/mpeg"> Your browser does not support the audio element. </audio> <audio class="st-door-aud"> <source src="assets/story/door.mp3" type="audio/mpeg"> Your browser does not support the audio element. </audio> <audio class="st-haunt-aud"> <source src="assets/story/haunted-bgm.mp3" type="audio/mpeg"> Your browser does not support the audio element. </audio> <div class="st-content"> <img src="assets/story/flag-right.png" alt="flags" class="st-flag st-flag--c-left"> <img src="assets/story/flag-left.png" alt="flags" class="st-flag st-flag--left"> <img src="assets/story/flag-left.png" alt="flags" class="st-flag st-flag--c-right"> <img src="assets/story/flag-right.png" alt="flags" class="st-flag st-flag--right"> <img src="assets/story/balloon-left.png" alt="balloon-left" class="st-balloon st-balloon--left"> <img src="assets/story/balloon-right.png" alt="balloon-right" class="st-balloon st-balloon--right"> <div class="st-frame"> <div class="st-img-back"> <div class="st-bd-pic"></div> <img class="st-cap" src="assets/story/bday-cap.svg" alt=""> <img class="st-confetti" src="assets/story/confetti.svg" alt=""> <img class="st-cake" src="assets/story/cake.svg" alt=""> <div class="st-velas"> <div class="st-fuego"></div> <div class="st-fuego"></div> <div class="st-fuego"></div> <div class="st-fuego"></div> <div class="st-fuego"></div> </div> </div> <div class="st-HBD-text"> <p class="st-HBD">Wish you a very Happy Birthday</p> <p class="st-nickname">My Love</p> <button class="btn hidden" id="storyNext">Continue 💖</button> </div> </div>  <div class="st-flash"></div> <div class="st-giftroom"> <p class="st-gift-text">Wow! That was something weird.</p> <p class="st-gift-text">Hey look! There's a gift for you..</p> <p class="st-gift-text">C'mon, let's open it and see what's in there!</p> </div> <div class="st-hallway"> <p class="st-hall-text">Hey!</p> <p class="st-hall-text">Maybe it's a bit late to move in the hallway,</p> <p class="st-hall-text">Things are creepy here...</p> <p class="st-hall-text">I think we should go back inside.</p> </div> <div class="st-empty-room"> <p class="st-room-text">Ok! Why is it so empty here?</p> <p class="st-room-text">You know what, let's move outside.</p> <p class="st-room-text">Let's see if anyone's over there...</p> </div> <div class="st-darkroom"> <p class="st-bb-text">Hey!</p> <p class="st-bb-text">Why is it so dark here?</p> <p class="st-bb-text"> <span class="st-name">My love</span>! Can you please switch on the lights? </p> </div> <div class="st-btn st-switch"></div> <div class="st-btn-ref"></div> </div></div>
+<button class="music hidden" id="music" aria-label="Toggle birthday song">🎵</button>
 
 <!-- 0. intro -->
-<section class="screen active" id="s0">
+<section class="screen" id="s0">
   <p id="introLine" class="serif"></p>
   <p class="skip">tap to skip</p>
 </section>
@@ -1074,10 +1077,10 @@ const WORDS = ['You', 'are', 'my', 'whole', 'world 💖']; // one word per candl
 const REASONS = [
   'Your smile makes my worst days feel okay.',
   'The way you laugh at my silly jokes, even the bad ones.',
-  'You turn ordinary moments into magic.',
-  'Your heart is the kindest I have ever known.',
-  'With you, I am the best version of me.',
-  'Because you are you — my favourite person in the world.',
+  'The way you roast my singing and still ask me for one more song.',
+  'How you steal my food and then say, "I was just tasting it."',
+  'You laugh at my worst jokes like they are my best ones.',
+  'You make me a better person, even when you are making fun of me.',
 ];
 const MESSAGE = `Happy birthday to the most beautiful girl in the whole world.
 
@@ -1277,28 +1280,18 @@ function toggleMusic(on = !playing) {
 }
 // pause with the tab so the loop doesn't pile up in the background
 document.addEventListener('visibilitychange', () => audio && (document.hidden ? audio.suspend() : audio.resume()));
-// lily song: TikTok's official embed player for the chosen video, created on her tap so sound may autoplay
-const LILY_TIKTOK = '7477242775394733334'; // ✏️ TikTok video id whose sound plays on the lily screen
-let lilyOn = false;
-const lilyMp3 = new Audio('lily-song.mp3'); lilyMp3.loop = true; // ✏️ optional local copy; used first if the file exists
-let useMp3 = true;
-const lilyCmd = type => { const f = $('#lilySong'); f && f.contentWindow.postMessage({ 'x-tiktok-player': true, type }, '*'); };
+// lily song: optional local lily-song.mp3 (drop it next to index.html); otherwise the built-in synth song plays
+let lilyOn = false, useMp3 = true;
+const lilyMp3 = new Audio('lily-song.mp3'); lilyMp3.loop = true;
 function startLilySong() {
   lilyOn = true; $('#music').textContent = '🎶';
-  if (useMp3) return lilyMp3.play().catch(() => { useMp3 = false; startLilySong(); }); // no file: fall back to TikTok
-  if (!$('#lilySong')) {
-    const f = document.createElement('iframe');
-    f.id = 'lilySong'; f.allow = 'autoplay; encrypted-media'; f.title = 'Lily song';
-    f.src = `https://www.tiktok.com/player/v1/${LILY_TIKTOK}?autoplay=1&muted=0&loop=1&controls=0&progress_bar=0&play_button=0&volume_control=0&fullscreen_button=0&timestamp=0&music_info=0&description=0&rel=0&native_context_menu=0&closed_caption=0`;
-    f.onload = () => [300, 1200].forEach(ms => setTimeout(() => { lilyCmd('unMute'); lilyCmd('play'); }, ms));
-    $('#sLily').appendChild(f);
-  } else { lilyCmd('unMute'); lilyCmd('play'); }
-  lilyOn = true; $('#music').textContent = '🎶';
+  if (useMp3) return lilyMp3.play().catch(() => { useMp3 = false; toggleMusic(true); });
+  toggleMusic(true);
 }
 $('#music').onclick = () => {
   if (!$('#sLily').classList.contains('active')) return toggleMusic();
-  if (!lilyOn) return startLilySong(); // lily screen: the button controls its song
-  useMp3 ? lilyMp3.pause() : lilyCmd('pause'); lilyOn = false; $('#music').textContent = '🔇';
+  if (!lilyOn) return startLilySong();
+  useMp3 ? lilyMp3.pause() : toggleMusic(false); lilyOn = false; $('#music').textContent = '🔇';
 };
 
 /* ---------- screens ---------- */
@@ -1312,7 +1305,7 @@ function show(id) {
 // 0. intro: lines fade in and out one by one
 let skipped = false;
 $('#s0').onclick = () => { skipped = true; show('sAsk'); };
-(async function intro() {
+async function intro() {
   const el = $('#introLine');
   for (const line of INTRO) {
     if (skipped) return;
@@ -1322,7 +1315,7 @@ $('#s0').onclick = () => { skipped = true; show('sAsk'); };
     await wait(1000);
   }
   if (!skipped) show('sAsk');
-})();
+}
 
 // ask: Yes runs away until she has tried hard enough
 const TEASE = ['Nope 😜', 'Try harder 😝', 'Too slow 💨', 'Almost! 🙈', 'So close 😘', 'Okay okay… you win 💖'];
@@ -1513,6 +1506,44 @@ recEl('recSend').onclick = async () => {
 
 $('#toLily').onclick = () => show('sLily');
 $('#s5').addEventListener('click', e => e.target.id !== 'toLily' && heartBurst(e.clientX, e.clientY, 25));
+</script>
+<script>
+/* ---------- story intro: dark room -> light -> door -> hallway -> gift -> birthday card ---------- */
+(() => {
+  const q = s => document.querySelector('#story ' + s), qa = s => document.querySelectorAll('#story ' + s);
+  const btn = q('.st-btn'), ref = q('.st-btn-ref'), frame = q('.st-frame'), next = $('#storyNext');
+  const dark = q('.st-darkroom'), giftRoom = q('.st-giftroom'), hall = q('.st-hallway'), empty = q('.st-empty-room'), flash = q('.st-flash');
+  const [sw, blast, door, haunt, hbd] = ['switch-aud', 'blast-aud', 'door-aud', 'haunt-aud', 'hbd-aud'].map(c => q('.st-' + c));
+
+  // reveal lines one by one (5s each); show the button after the last
+  const read = (els, then = () => {}) => els.forEach((el, i) => setTimeout(() => {
+    el.classList.add('st-read');
+    if (i === els.length - 1) { btn.style.display = 'inline-block'; ref.style.display = 'block'; then(); }
+  }, 5000 * i));
+  const leave = el => { el.classList.add('st-fade-in'); el.style.opacity = '0'; btn.style.display = ref.style.display = 'none'; };
+  const setBtn = cls => { btn.className = 'st-btn ' + cls; };
+  const fadeOutThen = (el, fn) => { leave(el); setTimeout(fn, 4000); };
+
+  ref.textContent = 'Click the Light Bulb.';
+  read(qa('.st-bb-text'));
+  btn.onclick = () => {
+    const c = btn.classList;
+    if (c.contains('st-switch')) { sw.play(); fadeOutThen(dark, () => { setBtn('st-door-out'); ref.textContent = 'Click the Door'; dark.style.display = 'none'; read(qa('.st-room-text')); }); ref.textContent = 'Click the Door'; }
+    else if (c.contains('st-door-out')) { door.play(); fadeOutThen(empty, () => { haunt.loop = true; haunt.play(); setBtn('st-door-in'); empty.style.display = 'none'; read(qa('.st-hall-text')); }); }
+    else if (c.contains('st-door-in')) { door.play(); fadeOutThen(hall, () => { hall.style.display = 'none'; setBtn('st-gift'); ref.textContent = 'Click the Gift'; read(qa('.st-gift-text')); }); }
+    else if (c.contains('st-gift')) {
+      haunt.pause(); blast.play(); giftRoom.style.display = 'none'; leave(flash);
+      hbd.loop = true; hbd.play(); frame.style.display = 'flex';
+      setTimeout(() => { frame.classList.add('st-appear'); frame.style.opacity = '1'; }, 1500);
+      setTimeout(() => { next.classList.remove('hidden'); next.classList.add('show'); }, 6000);
+    }
+  };
+  next.onclick = () => {
+    hbd.pause(); $('#story').classList.add('st-done'); $('#music').classList.remove('hidden');
+    setTimeout(() => $('#story').remove(), 1600);
+    show('s0'); intro();
+  };
+})();
 </script>
 </body>
 </html>

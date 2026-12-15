@@ -553,6 +553,13 @@
   <button class="btn" id="gateCopy">Copy link 🔗</button>
   <button class="gate-skip" id="gateGo">continue on phone anyway</button>
 </div>
+<div class="phone-gate hidden" id="fullGate" role="dialog" aria-labelledby="fullTitle">
+  <div class="gate-icon">🎁</div>
+  <h1 class="sec-title script grad" id="fullTitle">Ready, Promi?</h1>
+  <p class="serif">Want to see it in <b>full screen</b>? It looks much prettier 💖</p>
+  <button class="btn" id="fullGo">Open full screen ✨</button>
+  <button class="gate-skip" id="fullSkip">start without full screen</button>
+</div>
 <button class="chip skip-btn" id="skipBtn" aria-label="Skip to the next screen">Skip ›</button>
 
 <!-- 2. cake -->
@@ -1468,20 +1475,29 @@ $('#s5').addEventListener('click', e => e.target.id !== 'toLily' && heartBurst(e
   };
   // phones get a big "open on your laptop" screen first; the story waits until she continues
   const isPhone = /Android|iPhone|iPod|Mobile/i.test(navigator.userAgent) || (matchMedia('(pointer: coarse)').matches && innerWidth < 760);
-  if (!isPhone || location.hash === '#landscape') return startStory(); // #landscape: we are inside the phone frame below
+  if (location.hash === '#landscape') { // we are inside the phone frame below: offer full screen, then start
+    const root = parent.document.documentElement, full = root.requestFullscreen || root.webkitRequestFullscreen;
+    if (!full) return startStory(); // iPhone: no full screen for web pages, so don't offer it
+    const start = () => { $('#fullGate').remove(); startStory(); };
+    $('#fullGate').classList.remove('hidden');
+    $('#fullSkip').onclick = start;
+    $('#fullGo').onclick = () => {
+      Promise.resolve(full.call(root)).then(() => parent.screen.orientation.lock('landscape')).catch(() => {});
+      start();
+    };
+    return;
+  }
+  if (!isPhone) return startStory();
   $('#phoneGate').classList.remove('hidden');
   $('#gateCopy').onclick = () => navigator.clipboard.writeText(location.href)
     .then(() => { $('#gateCopy').textContent = 'Copied! Open it on your laptop 💕'; })
     .catch(() => { $('#gateCopy').textContent = location.href; });
-  // full screen + landscape. The site runs in a frame, so CSS can turn it sideways where the browser refuses to lock rotation (iPhone)
+  // landscape. The site runs in a frame, so CSS can turn it sideways where the browser refuses to lock rotation (iPhone)
   $('#gateGo').onclick = () => {
     bgTimers.forEach(clearInterval); removeEventListener('resize', buildGarland);
     const f = document.createElement('iframe');
     f.className = 'land'; f.title = 'Birthday surprise'; f.allow = 'autoplay; encrypted-media'; f.src = location.pathname + location.search + '#landscape';
     document.body.replaceChildren(f);
-    const root = document.documentElement;
-    Promise.resolve((root.requestFullscreen || root.webkitRequestFullscreen)?.call(root))
-      .then(() => screen.orientation.lock('landscape')).catch(() => {});
   };
 })();
 </script>

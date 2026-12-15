@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>secret</title>
+<!-- iPhone: opened from the Home Screen, the site runs without Safari's bars -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
 <link href="https://fonts.googleapis.com/css2?family=Courgette&display=swap" rel="stylesheet">
 <style>
   :root {
@@ -556,7 +560,7 @@
 <div class="phone-gate hidden" id="fullGate" role="dialog" aria-labelledby="fullTitle">
   <div class="gate-icon">🎁</div>
   <h1 class="sec-title script grad" id="fullTitle">Ready, Promi?</h1>
-  <p class="serif">Want to see it in <b>full screen</b>? It looks much prettier 💖</p>
+  <p class="serif" id="fullText">Want to see it in <b>full screen</b>? It looks much prettier 💖</p>
   <button class="btn" id="fullGo">Open full screen ✨</button>
   <button class="gate-skip" id="fullSkip">start without full screen</button>
 </div>
@@ -1477,10 +1481,17 @@ $('#s5').addEventListener('click', e => e.target.id !== 'toLily' && heartBurst(e
   const isPhone = /Android|iPhone|iPod|Mobile/i.test(navigator.userAgent) || (matchMedia('(pointer: coarse)').matches && innerWidth < 760);
   if (location.hash === '#landscape') { // we are inside the phone frame below: offer full screen, then start
     const root = parent.document.documentElement, full = root.requestFullscreen || root.webkitRequestFullscreen;
-    if (!full) return startStory(); // iPhone: no full screen for web pages, so don't offer it
+    if (parent.navigator.standalone) return startStory(); // opened from the iPhone Home Screen: already full screen
     const start = () => { $('#fullGate').remove(); startStory(); };
     $('#fullGate').classList.remove('hidden');
     $('#fullSkip').onclick = start;
+    if (!full) { // iPhone and some in-app browsers: a page can't go full screen by itself, so say how
+      $('#fullText').innerHTML = /iPhone|iPod/.test(navigator.userAgent)
+        ? 'For <b>full screen</b>: in Safari tap <b>Share</b>, then <b>Add to Home Screen</b>,<br>and open it from there 💖'
+        : 'For <b>full screen</b>, open this link in <b>Chrome</b> 💖';
+      $('#fullGo').textContent = 'Start now ✨'; $('#fullSkip').remove();
+      return $('#fullGo').onclick = start;
+    }
     $('#fullGo').onclick = () => {
       Promise.resolve(full.call(root)).then(() => parent.screen.orientation.lock('landscape')).catch(() => {});
       start();
